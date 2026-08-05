@@ -1,4 +1,4 @@
-# verilog-half-adder
+
 # Verilog Half Adder
 
 Implemented Half Adder using Verilog HDL.
